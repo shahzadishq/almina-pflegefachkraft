@@ -8,10 +8,7 @@ One-page recruiting funnel (structure based on sopa.karriere-archimed.de) for **
 
 ## Before going live
 
-1. **Placeholders** – everything with a yellow dashed box (`class="ph"`) still needs real data from the client:
-   - Salary / hourly rate (hero badge, Konditionen, FAQ)
-   - Shift lengths, part-time option, vacation days
-   - 3 real testimonials (name, quote, since year)
+1. **Content** – no placeholders left. Shift info (14,5 Dienste/Monat, Blockarbeit) comes from the job listings on almina-pflege.de/karriere-jobs/. Salary, vacation days and part-time are not published anywhere – add them if the client provides them. Reviews are real Google reviews (4,8 ★, 12 reviews).
 2. **Form submission** – set `FORM_ENDPOINT` at the top of the `<script>` block (Formspree, Make/Zapier webhook, or a PHP script). Empty = demo mode (nothing is sent).
 3. **Logo** – currently loaded from `https://almina-pflege.de/resources/almina-pflege-alminista.svg`; better copy it locally to `assets/`.
 4. **Brand colors** – petrol `#0E5C63` / coral `#E8735A` are placeholders; adjust the CSS variables in `:root` to the client's CI.
