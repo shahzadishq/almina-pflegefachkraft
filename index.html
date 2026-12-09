@@ -3,541 +3,359 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pflegefachkraft Intensivpflege (m/w/d) – Almina Pflege Stuttgart</title>
-<meta name="description" content="1:1-Intensivpflege statt Stationsstress: Werde Pflegefachkraft (m/w/d) bei Almina Pflege in Stuttgart und Umgebung. In 2 Minuten bewerben – ohne Anschreiben.">
+<title>Pflegefachkraft Intensivpflege (m/w/d), 1:1-Pflege Stuttgart · Almina Pflege</title>
+<meta name="description" content="1:1-Intensivpflege statt Stationsstress: Werde Pflegefachkraft (m/w/d) bei Almina Pflege in Stuttgart und Umgebung. In 2 Minuten bewerben, ohne Anschreiben.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
+/* Farben & Schrift 1:1 von almina-pflege.de – Layout im Stil der ARCHIMED-Landingpage */
 :root{
-  /* Farben 1:1 von almina-pflege.de */
-  --petrol:#00909D; --petrol-dark:#00909D; --petrol-soft:#EAF6F9;
-  --coral:#00909D; --coral-dark:#00909D; --sky:#62BDD4;
-  --cream:#FFFFFF; --sand:#F8F8F8;
-  --ink:#444444; --muted:#737373; --line:#E6E6E6; --white:#fff;
-  --radius:18px; --shadow:0 10px 30px rgba(0,144,157,.12);
+  --teal:#00909D; --sky:#62BDD4; --tint:#EAF6F9; --tint2:#D6EEF4;
+  --ink:#444444; --muted:#737373; --line:#E6E6E6; --bg:#F8F8F8; --dark:#444444;
+  --petrol:#00909D; --petrol-soft:#EAF6F9; --coral:#00909D; --coral-dark:#00909D; --cream:#F8F8F8;
+  --ease:cubic-bezier(.22,1,.36,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Open Sans',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+body{font-family:'Open Sans',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:16px;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3{font-family:'Open Sans',sans-serif;font-weight:700;line-height:1.2;color:var(--petrol)}
-h1{font-size:clamp(2rem,5.5vw,3.4rem)}
-h2{font-size:clamp(1.6rem,4vw,2.4rem);margin-bottom:.6em}
-h3{font-size:1.2rem;margin-bottom:.3em}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-section{padding:72px 0}
-.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sky);margin-bottom:.8em}
-.lead{font-size:1.15rem;color:var(--muted);max-width:640px}
-.center{text-align:center}.center .lead{margin:0 auto}
-mark{background:linear-gradient(transparent 60%,#CDEBF3 60%);color:inherit;padding:0 2px}
-/* Platzhalter: deutlich markiert, damit nichts Ungeprüftes live geht */
+::selection{background:var(--sky);color:#fff}
+
+/* ===== Schmale Seite ===== */
+.page{max-width:480px;margin:0 auto;background:#fff;min-height:100vh;box-shadow:0 0 0 1px var(--line),0 30px 80px rgba(0,0,0,.05);padding-bottom:110px;overflow:hidden}
+@media(min-width:520px){.page{margin:24px auto;border-radius:32px}}
+.sec{padding:44px 26px}
+.sec.grey{background:var(--bg)}
+.sec.tint{background:var(--tint)}
+.sec.dark{background:var(--dark);color:#fff}
+.kicker{font-size:.72rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--teal);margin-bottom:8px;display:block}
+.dark .kicker{color:var(--sky)}
+h1{font-size:2.35rem;font-weight:800;line-height:1.12;letter-spacing:-.02em;color:var(--ink)}
+h2{font-size:1.8rem;font-weight:800;line-height:1.15;letter-spacing:-.015em;color:var(--ink);margin-bottom:20px}
+.dark h2{color:#fff}
+h3{font-size:1.02rem;font-weight:700;line-height:1.3}
+.u{background:linear-gradient(transparent 68%,var(--tint2) 68%);padding:0 2px}
+.lead{color:var(--muted);font-size:1rem;margin-bottom:18px}
 .ph{background:#FFF3B0;outline:1px dashed #C9A400;border-radius:4px;padding:0 4px;color:#5A4A00}
 
-/* Buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;font:inherit;font-weight:700;font-size:1.05rem;border:0;border-radius:999px;padding:16px 30px;cursor:pointer;text-decoration:none;transition:transform .15s,background .15s,box-shadow .15s}
-.btn-primary{background:var(--petrol);color:#fff;box-shadow:0 8px 20px rgba(0,144,157,.30)}
-.btn-primary:hover{background:var(--sky);transform:translateY(-2px)}
-.btn-ghost{background:transparent;color:var(--petrol);border:2px solid var(--petrol)}
-.btn-ghost:hover{background:var(--petrol-soft)}
-.btn-sub{display:block;font-size:.85rem;color:var(--muted);margin-top:10px}
+/* ===== Kopf ===== */
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 26px 6px}
+.logo-pill{text-decoration:none;display:flex;align-items:center;border:1px solid var(--line);border-radius:16px;padding:6px 12px;background:#fff}
+.logo-pill img{height:46px;width:auto}
+.logo-text{font-weight:800;color:var(--teal);font-size:1.1rem}
+.region{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.78rem;font-weight:700}
+.hero{padding:16px 26px 36px;background:linear-gradient(180deg,#fff 0%,var(--bg) 100%)}
+.jobtitle{font-size:.85rem;font-weight:600;color:var(--muted);margin:10px 0 8px}
+.hero-img{margin:22px 0 18px;border-radius:22px;overflow:hidden;position:relative;box-shadow:0 18px 40px rgba(0,0,0,.10)}
+.hero-img img{width:100%;aspect-ratio:16/11;object-fit:cover;object-position:30% center;transition:transform 1.2s var(--ease)}
+.hero-img:hover img{transform:scale(1.04)}
+.hero-img .float{position:absolute;right:12px;bottom:12px;background:rgba(255,255,255,.95);border-radius:14px;padding:8px 12px;font-size:.78rem;font-weight:700;display:flex;gap:8px;align-items:center;box-shadow:0 8px 20px rgba(0,0,0,.12);animation:float 5s ease-in-out infinite}
+.hero-img .float b{color:var(--teal);font-size:1rem}
+@keyframes float{50%{transform:translateY(-6px)}}
+.sub{font-size:1.02rem;color:var(--muted);margin-bottom:18px}
+.sub b{color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:18px}
+.fact{border:1px solid var(--line);border-radius:14px;background:#fff;padding:12px 6px;text-align:center;font-size:.78rem;font-weight:700;line-height:1.3}
+.fact svg{width:18px;height:18px;stroke:var(--teal);fill:none;stroke-width:2;display:block;margin:0 auto 6px}
 
-/* Header */
-.topbar{background:var(--petrol);color:#fff;font-size:.85rem}
-.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:38px;gap:16px}
-.topbar a{color:#fff;text-decoration:none;font-weight:600}
-.topbar .tb-left{display:flex;gap:22px;align-items:center}
-.topbar .hotline{background:var(--sky);border-radius:999px;padding:4px 14px;letter-spacing:.04em}
-.topbar .hotline b{font-weight:800;margin-right:6px}
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);box-shadow:0 2px 18px rgba(0,0,0,.06);transition:box-shadow .2s}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:92px;transition:height .2s}
-header.scrolled .wrap{height:70px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
-.logo img{height:72px;width:auto;transition:height .2s}
-header.scrolled .logo img{height:52px}
-.logo-text{font-weight:800;font-size:1.4rem;color:var(--petrol)}
-.mainnav{display:flex;gap:28px}
-.mainnav a{text-decoration:none;font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);position:relative;padding:6px 0}
-.mainnav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--sky);transition:width .2s}
-.mainnav a:hover{color:var(--petrol)}.mainnav a:hover::after{width:100%}
-.head-cta{display:flex;align-items:center;gap:12px}
-.head-cta .btn{padding:12px 22px;font-size:.95rem}
-.call-btn{display:none;width:46px;height:46px;border-radius:50%;background:var(--petrol-soft);color:var(--petrol);align-items:center;justify-content:center;text-decoration:none}
-.call-btn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2}
-@media(max-width:980px){.mainnav{display:none}}
-@media(max-width:640px){.topbar .tb-mail,.topbar .tb-hours{display:none}.topbar .wrap{justify-content:center}
-  header .wrap{height:72px}.logo img{height:54px}.head-cta .btn{display:none}.call-btn{display:inline-flex}}
+/* ===== Buttons ===== */
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;font:inherit;font-weight:800;font-size:1.05rem;border:0;border-radius:16px;padding:15px 20px;cursor:pointer;text-decoration:none;color:#fff;background:linear-gradient(135deg,#00909D 0%,#00A3AF 100%);box-shadow:0 12px 26px rgba(0,144,157,.32);position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.btn small{display:block;font-size:.72rem;font-weight:600;opacity:.9}
+.btn .t{text-align:center;line-height:1.25}
+.btn::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(120deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-20deg);animation:sheen 3.8s ease-in-out infinite}
+@keyframes sheen{0%,60%{left:-120%}100%{left:140%}}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 30px rgba(0,144,157,.38)}
+.btn-ghost{background:#fff;color:var(--teal);border:2px solid var(--teal);box-shadow:none}
+.btn-ghost::after{display:none}
+.btn-sub{display:block;text-align:center;font-size:.8rem;color:var(--muted);margin-top:8px}
 
-/* Hero */
-.hero{padding:56px 0 72px;background:radial-gradient(circle at 85% 20%,#DDF1F6 0,transparent 45%),radial-gradient(circle at 10% 90%,var(--petrol-soft) 0,transparent 50%)}
-.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
-.hero h1{margin-bottom:.4em}
-.hero .lead{margin-bottom:1.6em}
-.hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
-.badge{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.9rem;font-weight:600}
-.badge b{color:var(--coral-dark)}
-.hero-visual{position:relative}
-.hero-photo{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:35% center;border-radius:28px;box-shadow:var(--shadow)}
-.hero-card{background:var(--petrol);color:#fff;border-radius:22px;padding:22px 24px;box-shadow:0 18px 40px rgba(0,0,0,.18);position:absolute;left:-36px;bottom:-28px;max-width:290px}
-.hero-card .big-compare{margin:4px 0 6px}.hero-card .big-compare .num{font-size:3.6rem}.hero-card .big-compare .num.old{font-size:2rem}
-@media(max-width:860px){.hero-card{position:relative;left:auto;bottom:auto;max-width:none;margin:-60px 16px 0}.hero-photo{aspect-ratio:4/3}}
-.big-compare{display:flex;align-items:flex-end;gap:16px;margin:10px 0 18px}
-.big-compare .num{font-family:'Open Sans',sans-serif;font-size:5rem;line-height:.9;font-weight:700}
-.big-compare .num.old{font-size:2.6rem;opacity:.45;text-decoration:line-through}
-.hero-card p{opacity:.9}
-.hero-card ul{display:none}
-.hero-card li::before{content:"✓";color:var(--sky);font-weight:700;margin-right:8px}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:32px}.hero{padding-top:36px}}
+/* ===== Karten ===== */
+.box{border:1px solid var(--line);border-radius:18px;background:#fff;padding:18px 18px}
+.box + .box{margin-top:14px}
+.box-title{font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+.checks{list-style:none;display:grid;gap:8px}
+.checks li{display:flex;gap:10px;font-size:.92rem}
+.checks li::before{content:"✓";color:var(--teal);font-weight:800;flex:none}
+.rating{display:flex;gap:14px;align-items:center;text-decoration:none}
+.rating .g{flex:none;width:56px;height:56px;border-radius:14px;background:var(--tint);display:grid;place-items:center;font-weight:800;font-size:1.5rem;color:var(--teal)}
+.stars{color:var(--sky);letter-spacing:2px;font-size:.95rem}
+.rating strong{display:block;font-size:1.15rem}
+.rating div > span:last-child{font-size:.82rem;color:var(--muted)}
 
-/* Trust strip */
-.trust{background:#fff;border-block:1px solid var(--line);padding:22px 0}
-.trust .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 40px;font-weight:600;color:var(--muted);font-size:.95rem}
-.trust span::before{content:"●";color:var(--sky);margin-right:8px;font-size:.7em;vertical-align:middle}
+/* ===== Vorteile ===== */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:24px}
+.stat{border:1px solid var(--line);border-radius:18px;padding:16px 6px;text-align:center;transition:transform .4s var(--ease),box-shadow .4s}
+.stat:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(0,144,157,.12)}
+.stat .ico{width:44px;height:44px;border-radius:12px;background:var(--tint);display:grid;place-items:center;margin:0 auto 10px}
+.stat .ico svg{width:22px;height:22px;stroke:var(--teal);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.stat b{display:block;color:var(--teal);font-size:1.15rem;font-weight:800;line-height:1.2}
+.stat span{font-size:.78rem;color:var(--muted)}
+.divider{height:1px;background:var(--line);margin:4px 0 22px}
+.feat{display:flex;gap:14px;margin-bottom:20px}
+.feat .ico{flex:none;width:40px;height:40px;border-radius:12px;background:var(--tint);display:grid;place-items:center;transition:transform .4s var(--ease),background .3s}
+.feat .ico svg{width:20px;height:20px;stroke:var(--teal);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.feat:hover .ico{transform:rotate(-8deg) scale(1.08);background:var(--teal)}
+.feat:hover .ico svg{stroke:#fff}
+.feat p{font-size:.88rem;color:var(--muted);margin-top:2px}
 
-/* Cards */
-.grid{display:grid;gap:20px}
-.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
-@media(max-width:900px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){.g2,.g3,.g4{grid-template-columns:1fr}}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
-.icon{width:52px;height:52px;border-radius:14px;background:var(--petrol-soft);display:grid;place-items:center;margin-bottom:14px}
-.icon svg{width:26px;height:26px;stroke:var(--petrol);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.card p{color:var(--muted);font-size:.97rem}
+/* ===== Konditionen (dunkel) ===== */
+.cond{list-style:none;display:grid;gap:10px}
+.cond li{display:flex;gap:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:14px;transition:background .3s,transform .4s var(--ease)}
+.cond li:hover{background:rgba(255,255,255,.11);transform:translateX(4px)}
+.cond .ico{flex:none;width:40px;height:40px;border-radius:12px;background:rgba(98,189,212,.18);display:grid;place-items:center}
+.cond .ico svg{width:20px;height:20px;stroke:var(--sky);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cond .n{font-size:.72rem;font-weight:800;color:var(--sky)}
+.cond h3{color:#fff;margin:1px 0 3px}
+.cond p{font-size:.86rem;color:rgba(255,255,255,.78)}
+.cond .ph{color:#5A4A00}
 
-/* Requirements */
-.req{background:var(--sand)}
-.req-list{list-style:none;display:grid;gap:14px;margin-top:24px}
-.req-list li{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:14px;padding:16px 18px;border:1px solid var(--line)}
-.req-list .chk{flex:none;width:28px;height:28px;border-radius:50%;background:var(--petrol);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem}
-.req-note{margin-top:22px;background:var(--petrol);color:#fff;border-radius:14px;padding:18px 20px}
-.req-note b{color:var(--sky)}
+/* ===== Vergleich ===== */
+.cmp{display:grid;grid-template-columns:1fr 1fr;font-size:.86rem}
+.cmp > div{padding:12px 10px;border-bottom:1px solid var(--line)}
+.cmp .h{font-weight:700;font-size:.78rem;color:var(--muted)}
+.cmp .r{background:var(--tint);font-weight:600;color:var(--ink)}
+.cmp .r.h{color:var(--teal);border-radius:14px 14px 0 0}
+.cmp .r.last{border-radius:0 0 14px 14px;border-bottom:0}
+.cmp .l{color:var(--muted)}
+.cmp .l.last{border-bottom:0}
 
-/* Comparison */
-.cmp{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);margin-top:28px}
-.cmp th,.cmp td{padding:16px 18px;text-align:left;border-bottom:1px solid var(--line);font-size:.97rem;vertical-align:top}
-.cmp thead th{font-family:'Open Sans',sans-serif;font-size:.9rem;text-transform:uppercase;letter-spacing:.05em}
-.cmp thead th:nth-child(2){color:var(--muted)}
-.cmp thead th:nth-child(3){background:var(--petrol);color:#fff}
-.cmp td:nth-child(1){font-weight:600;width:22%}
-.cmp td:nth-child(2){color:var(--muted)}
-.cmp td:nth-child(3){background:var(--petrol-soft);font-weight:600;color:var(--petrol-dark)}
-.cmp tr:last-child td{border-bottom:0}
-@media(max-width:640px){.cmp{table-layout:fixed}.cmp th,.cmp td{padding:12px 8px;font-size:.84rem;word-wrap:break-word;hyphens:auto}.cmp td:nth-child(1){width:26%}.cmp thead th{font-size:.72rem;letter-spacing:.02em}}
+/* ===== Bewertungen ===== */
+.quote{background:#fff;border-radius:18px;padding:18px;margin-bottom:12px;box-shadow:0 6px 18px rgba(0,0,0,.04)}
+.quote p{font-size:.95rem;margin:6px 0 12px}
+.who{display:flex;gap:10px;align-items:center;font-size:.82rem}
+.avatar{width:36px;height:36px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:800}
+.who div span{color:var(--muted)}
+.g-link{display:block;text-align:center;font-size:.85rem;font-weight:700;color:var(--teal);margin-top:6px}
 
-/* Conditions */
-.cond{counter-reset:c;list-style:none;display:grid;gap:16px;margin-top:28px}
-.cond li{counter-increment:c;display:grid;grid-template-columns:56px 1fr;gap:16px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-.cond li::before{content:counter(c,decimal-leading-zero);font-family:'Open Sans',sans-serif;font-size:1.8rem;font-weight:800;color:var(--sky)}
-.cond p{color:var(--muted)}
+/* ===== Über uns ===== */
+.team{border-radius:22px;overflow:hidden;margin-bottom:20px}
+.team img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:.78rem;font-weight:600;background:#fff}
+.badges{margin-top:20px}
+.badges img{width:100%;max-width:340px;margin:0 auto}
 
-/* Testimonials */
-.quote{background:#fff;border-radius:var(--radius);padding:28px;border:1px solid var(--line);position:relative}
-.quote::before{content:"“";font-family:Georgia,serif;font-size:4rem;line-height:1;color:var(--sky);position:absolute;top:10px;right:22px;opacity:.5}
-.quote p{font-size:1.05rem;margin-bottom:16px}
-.stars{color:var(--sky);letter-spacing:2px;font-size:1.05rem;margin-bottom:10px}
-.g-rating{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 18px;text-decoration:none;color:var(--ink);font-size:.95rem}
-.g-rating b{font-size:1.2rem;color:var(--petrol)}.g-rating .stars{margin:0}
-.who{display:flex;align-items:center;gap:12px;font-size:.92rem}
-.avatar{width:44px;height:44px;border-radius:50%;background:var(--petrol-soft);display:grid;place-items:center;font-weight:700;color:var(--petrol)}
-
-/* Locations */
-.loc{background:var(--petrol);color:#fff}
-.loc h2{color:#fff}
-.loc .lead{color:rgba(255,255,255,.8)}
-.loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-.loc-grid img{border-radius:24px;width:100%;aspect-ratio:4/3;object-fit:cover}
-@media(max-width:860px){.loc-grid{grid-template-columns:1fr}}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.chip{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;font-weight:600;font-size:.88rem}
-
-/* FAQ */
-.faq-group h3{font-family:'Open Sans',sans-serif;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em;color:var(--coral-dark);margin:28px 0 10px}
-details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
-summary{cursor:pointer;list-style:none;padding:18px 52px 18px 20px;font-weight:600;position:relative}
+/* ===== FAQ ===== */
+.faq-h{font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin:22px 0 8px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:15px 34px 15px 0;font-weight:700;font-size:.95rem;position:relative}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:1.5rem;color:var(--petrol);transition:transform .2s}
+summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:1.4rem;color:var(--teal);transition:transform .25s}
 details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
-details p{padding:0 20px 18px;color:var(--muted)}
+details p{padding:0 0 16px;color:var(--muted);font-size:.9rem;animation:fadeUp .4s var(--ease)}
 
-/* Final CTA */
-.final{text-align:center;background:radial-gradient(circle at 50% 0,#DDF1F6 0,transparent 60%)}
+/* ===== Abschluss ===== */
+.final{text-align:center}
+.final .lead{margin:0 auto 20px}
+.contact{margin-top:18px;font-size:.88rem;color:var(--muted)}
+.contact a{color:var(--teal);font-weight:700;text-decoration:none}
+footer{padding:26px;font-size:.78rem;color:var(--muted);border-top:1px solid var(--line);text-align:center}
+footer a{color:var(--ink);text-decoration:none;margin:0 8px;font-weight:600}
 
-/* Footer */
-footer{background:#444444;color:rgba(255,255,255,.75);padding:40px 0;font-size:.92rem}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
-footer a{color:#fff;text-decoration:none;margin-right:18px}
-footer a:hover{text-decoration:underline}
+/* ===== Sticky CTA ===== */
+.mobile-cta{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(448px,calc(100% - 28px));z-index:60;transition:opacity .3s,transform .3s}
+.mobile-cta.hide{opacity:0;pointer-events:none;transform:translate(-50%,20px)}
+.mobile-cta::before{content:"";position:absolute;inset:-30px -16px -14px;background:linear-gradient(transparent,rgba(255,255,255,.95) 55%);z-index:-1;border-radius:0 0 24px 24px}
 
-/* Sticky mobile CTA */
-.mobile-cta{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none}
-.mobile-cta .btn{width:100%}
-@media(max-width:640px){.mobile-cta{display:block}body{padding-bottom:84px}}
-.mobile-cta.hide{display:none!important}
+/* ===== Fortschritt ===== */
+.progress-top{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--teal),var(--sky));z-index:200}
 
-/* ===== Funnel overlay ===== */
-.funnel{position:fixed;inset:0;z-index:100;background:rgba(68,68,68,.55);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:16px}
+/* ===== Animationen ===== */
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero > *{animation:fadeUp .8s var(--ease) both}
+.hero > *:nth-child(2){animation-delay:.08s}.hero > *:nth-child(3){animation-delay:.16s}.hero > *:nth-child(4){animation-delay:.26s}
+.hero > *:nth-child(5){animation-delay:.34s}.hero > *:nth-child(6){animation-delay:.42s}.hero > *:nth-child(7){animation-delay:.5s}
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* ===== Funnel ===== */
+.funnel{position:fixed;inset:0;z-index:100;background:rgba(68,68,68,.55);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:14px}
 .funnel.open{display:flex}
-.f-box{background:var(--cream);width:100%;max-width:560px;max-height:calc(100vh - 32px);overflow:auto;border-radius:24px;box-shadow:0 30px 80px rgba(0,0,0,.25);position:relative}
-.f-head{padding:18px 22px 0;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.f-box{background:#fff;width:100%;max-width:460px;max-height:calc(100vh - 28px);overflow:auto;border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.25);animation:pop .45s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(20px) scale(.97)}to{opacity:1;transform:none}}
+.f-head{padding:18px 22px 0;display:flex;align-items:center;gap:12px}
 .f-progress{flex:1;height:6px;background:var(--line);border-radius:999px;overflow:hidden}
-.f-progress i{display:block;height:100%;width:0;background:var(--sky);transition:width .3s}
+.f-progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--sky));transition:width .35s var(--ease)}
 .f-close{background:none;border:0;font-size:1.6rem;line-height:1;cursor:pointer;color:var(--muted);padding:4px 8px}
-.f-body{padding:22px 26px 28px}
-.f-step{display:none;animation:fade .25s ease}
+.f-body{padding:20px 24px 26px}
+.f-step{display:none;animation:fadeUp .3s ease}
 .f-step.active{display:block}
-@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.f-count{font-size:.82rem;font-weight:700;color:var(--coral-dark);text-transform:uppercase;letter-spacing:.06em}
-.f-step h3{font-size:1.45rem;margin:6px 0 18px}
-.opts{display:grid;gap:10px}
-.opt{font:inherit;text-align:left;background:#fff;border:2px solid var(--line);border-radius:14px;padding:15px 18px;cursor:pointer;font-weight:600;display:flex;align-items:center;gap:12px;transition:border-color .15s,background .15s}
-.opt:hover{border-color:var(--petrol)}
-.opt.sel{border-color:var(--petrol);background:var(--petrol-soft)}
-.opt .em{font-size:1.25rem}
-.f-back{background:none;border:0;color:var(--muted);font:inherit;font-size:.92rem;cursor:pointer;margin-top:16px;text-decoration:underline}
-.field{margin-bottom:14px}
-.field label{display:block;font-weight:600;font-size:.92rem;margin-bottom:6px}
-.field input,.field select{width:100%;font:inherit;padding:13px 14px;border:2px solid var(--line);border-radius:12px;background:#fff}
-.field input:focus,.field select:focus{outline:none;border-color:var(--petrol)}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media(max-width:480px){.row2{grid-template-columns:1fr}}
-.consent{display:flex;gap:10px;font-size:.85rem;color:var(--muted);margin:6px 0 18px;align-items:flex-start}
-.consent input{margin-top:4px;flex:none;width:18px;height:18px}
-.err{color:#B3261E;font-size:.85rem;margin:-6px 0 12px;display:none}
-.f-btn{width:100%}
-.upload{border:2px dashed var(--petrol);border-radius:16px;padding:26px;text-align:center;background:#fff;cursor:pointer;margin-bottom:12px}
+.f-count{font-size:.72rem;font-weight:800;color:var(--teal);text-transform:uppercase;letter-spacing:.08em}
+.f-step h3{font-size:1.35rem;font-weight:800;margin:6px 0 16px;color:var(--ink)}
+.opts{display:grid;gap:9px}
+.opt{font:inherit;text-align:left;background:#fff;border:2px solid var(--line);border-radius:14px;padding:13px 16px;cursor:pointer;font-weight:600;font-size:.95rem;display:flex;align-items:center;gap:12px;transition:border-color .2s,background .2s,transform .2s}
+.opt:hover{border-color:var(--teal);transform:translateX(3px)}
+.opt.sel{border-color:var(--teal);background:var(--tint)}
+.opt .em{font-size:1.15rem}
+.f-back{background:none;border:0;color:var(--muted);font:inherit;font-size:.88rem;cursor:pointer;margin-top:14px;text-decoration:underline}
+.field{margin-bottom:12px}
+.field label{display:block;font-weight:700;font-size:.85rem;margin-bottom:5px}
+.field input,.field select{width:100%;font:inherit;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:#fff}
+.field input:focus,.field select:focus{outline:none;border-color:var(--teal)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.consent{display:flex;gap:10px;font-size:.8rem;color:var(--muted);margin:6px 0 16px;align-items:flex-start}
+.consent input{margin-top:3px;flex:none;width:18px;height:18px;accent-color:var(--teal)}
+.err{color:#B3261E;font-size:.82rem;margin:-4px 0 10px;display:none}
+.upload{border:2px dashed var(--teal);border-radius:16px;padding:24px;text-align:center;background:var(--tint);cursor:pointer;margin-bottom:12px;display:block}
 .upload input{display:none}
 .upload small{display:block;color:var(--muted);margin-top:4px}
-.file-name{font-weight:600;color:var(--petrol);margin-top:8px}
-.link-btn{background:none;border:0;font:inherit;color:var(--petrol);font-weight:600;cursor:pointer;text-decoration:underline;display:block;margin:12px auto 0}
-.steps-next{list-style:none;display:grid;gap:12px;margin:18px 0}
-.steps-next li{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
-.steps-next b{flex:none;width:28px;height:28px;border-radius:50%;background:var(--sky);color:#fff;display:grid;place-items:center;font-size:.9rem}
-.done-icon{width:68px;height:68px;border-radius:50%;background:var(--petrol);color:#fff;display:grid;place-items:center;font-size:2rem;margin-bottom:12px}
-
-/* ================= PREMIUM / ANIMATIONEN ================= */
-:root{--ease:cubic-bezier(.22,1,.36,1)}
-body{background:#fff}
-::selection{background:var(--sky);color:#fff}
-h1{font-weight:800;letter-spacing:-.02em}
-h2{font-weight:800;letter-spacing:-.015em}
-.hero h1 .accent{background:linear-gradient(90deg,var(--petrol),var(--sky),var(--petrol));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
-@keyframes shine{to{background-position:200% center}}
-
-/* Hero Hintergrund: weiche, schwebende Formen */
-.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#F4FAFB 0%,#fff 100%)}
-.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;z-index:0;animation:blob 14s ease-in-out infinite alternate}
-.hero::before{width:480px;height:480px;background:#CDEBF3;top:-160px;right:-120px}
-.hero::after{width:380px;height:380px;background:#D9F0F2;bottom:-180px;left:-120px;animation-delay:-6s}
-@keyframes blob{to{transform:translate(40px,30px) scale(1.12)}}
-.hero .wrap{position:relative;z-index:1}
-
-/* Hero Entrance */
-.hero-in>*{opacity:0;transform:translateY(24px);animation:up .9s var(--ease) forwards}
-.hero-in>*:nth-child(1){animation-delay:.05s}.hero-in>*:nth-child(2){animation-delay:.15s}.hero-in>*:nth-child(3){animation-delay:.28s}
-.hero-in>*:nth-child(4){animation-delay:.4s}.hero-in>*:nth-child(5){animation-delay:.5s}.hero-in>*:nth-child(6){animation-delay:.58s}
-@keyframes up{to{opacity:1;transform:none}}
-.hero-visual{opacity:0;animation:photoIn 1.2s var(--ease) .25s forwards}
-@keyframes photoIn{from{opacity:0;transform:translateX(40px) scale(.96)}to{opacity:1;transform:none}}
-.hero-photo{border-radius:32px 32px 32px 120px;transition:transform .8s var(--ease)}
-.hero-visual:hover .hero-photo{transform:scale(1.015)}
-.hero-visual::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:2px solid var(--sky);border-radius:32px 32px 32px 120px;z-index:-1;opacity:.6}
-.hero-card{animation:float 5s ease-in-out 1.4s infinite;backdrop-filter:blur(6px)}
-@keyframes float{50%{transform:translateY(-10px)}}
-.hero-chip{position:absolute;top:28px;right:-22px;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 14px 34px rgba(0,0,0,.12);display:flex;align-items:center;gap:10px;font-weight:700;font-size:.9rem;animation:float 6s ease-in-out .6s infinite}
-.hero-chip .dot{width:38px;height:38px;border-radius:12px;background:var(--petrol-soft);display:grid;place-items:center;color:var(--petrol);font-size:1.1rem}
-.hero-chip small{display:block;font-weight:600;color:var(--muted);font-size:.78rem}
-@media(max-width:860px){.hero-chip{right:12px;top:12px}.hero-visual::before{display:none}}
-
-/* Buttons: Glanz-Effekt */
-.btn-primary{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--petrol) 0%,#00A3AF 100%)}
-.btn-primary::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(120deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .7s var(--ease)}
-.btn-primary:hover::after{left:140%}
-.btn-primary:hover{background:linear-gradient(135deg,var(--petrol) 0%,var(--sky) 100%);box-shadow:0 14px 30px rgba(0,144,157,.35)}
-.pulse{animation:pulse 2.6s ease-out infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(98,189,212,.55)}70%{box-shadow:0 0 0 16px rgba(98,189,212,0)}100%{box-shadow:0 0 0 0 rgba(98,189,212,0)}}
-
-/* Header Glas */
-header{background:rgba(255,255,255,.82);backdrop-filter:saturate(1.4) blur(14px)}
-
-/* Cards: Premium Hover */
-.card,.quote,.cond li,.req-list li,details{transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .3s}
-.card:hover,.quote:hover,.cond li:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(0,144,157,.13);border-color:#CDEBF3}
-.req-list li:hover{transform:translateX(6px);border-color:#CDEBF3}
-.card{position:relative;overflow:hidden}
-.card::before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,var(--petrol),var(--sky));transition:width .5s var(--ease)}
-.card:hover::before{width:100%}
-.icon{transition:transform .5s var(--ease),background .3s}
-.card:hover .icon{transform:rotate(-6deg) scale(1.08);background:var(--petrol)}
-.card:hover .icon svg{stroke:#fff}
-details[open]{box-shadow:0 12px 28px rgba(0,144,157,.10);border-color:#CDEBF3}
-details p{animation:up .45s var(--ease)}
-
-/* Vergleichstabelle */
-.cmp{box-shadow:0 20px 50px rgba(0,0,0,.06)}
-.cmp tbody tr{transition:background .25s}
-.cmp tbody tr:hover td:nth-child(3){background:#D6EEF4}
-
-/* Über-uns Bild */
-.loc{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--petrol) 0%,#00A3AF 100%)}
-.loc::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;border:70px solid rgba(255,255,255,.06);right:-200px;top:-200px}
-.loc-grid img{border-radius:28px 28px 28px 100px;box-shadow:0 30px 60px rgba(0,0,0,.2);transition:transform .8s var(--ease)}
-.loc-grid img:hover{transform:scale(1.02) rotate(-.5deg)}
-.chip{transition:background .3s,transform .3s}.chip:hover{background:rgba(255,255,255,.3);transform:translateY(-2px)}
-
-/* Section-Trenner */
-.section-line{width:56px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--petrol),var(--sky));margin:0 0 18px}
-.center .section-line{margin:0 auto 18px}
-
-/* Scroll-Reveal */
-.js .reveal{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
-.js .reveal.in{opacity:1;transform:none}
-.js .reveal-l{opacity:0;transform:translateX(-40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
-.js .reveal-l.in{opacity:1;transform:none}
-
-/* Scroll-Fortschritt */
-.progress-top{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--petrol),var(--sky));z-index:200}
-
-/* Funnel-Box */
-.f-box{animation:pop .45s var(--ease)}
-@keyframes pop{from{opacity:0;transform:translateY(20px) scale(.97)}to{opacity:1;transform:none}}
-.opt{transition:border-color .2s,background .2s,transform .2s}
-.opt:hover{transform:translateX(4px)}
-.done-icon{animation:popIn .6s var(--ease)}
+.file-name{font-weight:700;color:var(--teal);margin-top:8px}
+.link-btn{background:none;border:0;font:inherit;color:var(--teal);font-weight:700;cursor:pointer;text-decoration:underline;display:block;margin:12px auto 0}
+.steps-next{list-style:none;display:grid;gap:10px;margin:16px 0}
+.steps-next li{display:flex;gap:12px;align-items:flex-start;background:var(--bg);border-radius:12px;padding:12px 14px;font-size:.9rem}
+.steps-next b{flex:none;width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:.85rem}
+.done-icon{width:64px;height:64px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:1.9rem;margin-bottom:12px;animation:popIn .6s var(--ease)}
 @keyframes popIn{0%{transform:scale(0)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
 
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal,.js .reveal-l,.hero-in>*,.hero-visual{opacity:1!important;transform:none!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal{opacity:1!important;transform:none!important}}
 </style>
 </head>
 <body>
 <div class="progress-top" id="progressTop"></div>
 
-<!-- ================= HEADER ================= -->
-<div class="topbar">
-  <div class="wrap">
-    <div class="tb-left">
-      <a class="hotline" href="tel:+4971188784141"><b>HOTLINE</b>+49 711 88784141</a>
-      <a class="tb-mail" href="mailto:info@almina-pflege.de">✉ info@almina-pflege.de</a>
-    </div>
-    <span class="tb-hours">Thingstraße 29 · 70565 Stuttgart</span>
-  </div>
-</div>
-<header id="siteHeader">
-  <div class="wrap">
-    <a class="logo" href="https://almina-pflege.de/" aria-label="Almina Pflege – Ambulante Intensivpflege">
+<main class="page">
+
+  <!-- ===== KOPF ===== -->
+  <div class="top" id="siteHeader">
+    <a class="logo-pill" href="https://almina-pflege.de/" aria-label="Almina Pflege">
       <img src="https://almina-pflege.de/resources/almina-pflege-alminista.svg" alt="Almina Pflege GmbH" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'">
       <span class="logo-text" style="display:none">Almina Pflege</span>
     </a>
-    <nav class="mainnav" aria-label="Seitennavigation">
-      <a href="#vorteile">Vorteile</a>
-      <a href="#konditionen">Konditionen</a>
-      <a href="#ueber-uns">Über uns</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <div class="head-cta">
-      <a class="call-btn" href="tel:+4971188784141" aria-label="Anrufen"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
-      <button class="btn btn-primary" data-open-funnel>Jetzt bewerben</button>
-    </div>
+    <span class="region">📍 Region Stuttgart</span>
   </div>
-</header>
 
-<!-- ================= HERO ================= -->
-<section class="hero">
-  <div class="wrap">
-    <div class="hero-in">
-      <span class="eyebrow">Pflegefachkraft Intensivpflege (m/w/d) · Stuttgart &amp; Umgebung</span>
-      <h1>Du liebst die Pflege.<br>Nur nicht den <span class="accent">Stationsstress.</span></h1>
-      <p class="lead">Außerklinische 1:1-Intensivpflege bei Almina: <mark><b>Ein Patient statt eine ganze Station.</b></mark> Endlich wieder Zeit für das, wofür du Pflegekraft geworden bist.</p>
-      <div class="hero-badges">
-        <span class="badge">💶 <b class="ph">bis XX €/Std.</b> + Zuschläge</span>
-        <span class="badge">🕒 Flexibles Schichtmodell</span>
-        <span class="badge">🎓 Fortbildung bezahlt</span>
-      </div>
-      <div><button class="btn btn-primary pulse" data-open-funnel>Passt 1:1-Pflege zu mir? →</button></div>
-      <span class="btn-sub">2 Minuten · Ohne Anschreiben · Streng vertraulich</span>
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <p class="jobtitle">Pflegefachkraft Intensivpflege (m/w/d)</p>
+    <h1>Du liebst die Pflege. Nur nicht den <span class="u">Stationsstress</span>.</h1>
+    <div class="hero-img">
+      <img src="https://almina-pflege.de/media/3zu1/startseite.jpg" alt="Pflegefachkraft von Almina in der 1:1-Intensivpflege">
+      <div class="float"><b>4,8</b><span class="stars">★★★★★</span> Google</div>
     </div>
-    <div class="hero-visual">
-    <img class="hero-photo" src="https://almina-pflege.de/media/3zu1/startseite.jpg" alt="Pflegefachkraft von Almina in der 1:1-Intensivpflege">
-    <div class="hero-chip"><span class="dot">★</span><div>4,8 auf Google<small>12 Bewertungen</small></div></div>
-    <div class="hero-card">
-      <p style="font-weight:600;opacity:.85">Deine Patienten pro Schicht</p>
-      <div class="big-compare"><span class="num old">10+</span><span class="num" id="countOne">1</span></div>
-      <p style="font-size:.95rem">Volle Aufmerksamkeit für einen beatmeten Menschen – in seinem Zuhause.</p>
-      <ul>
-        <li>Unbefristet &amp; patientenunabhängig angestellt</li>
-        <li>Steuerfreie Zuschläge &amp; Fahrtkostenerstattung</li>
-        <li>Keine Intensiv-Erfahrung? Wir arbeiten dich ein.</li>
+    <p class="sub">Außerklinische 1:1-Intensivpflege rund um Stuttgart: <b>1 Patient statt einer ganzen Station.</b> Endlich wieder Zeit für gute Pflege.</p>
+    <div class="facts">
+      <div class="fact"><svg viewBox="0 0 24 24"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><span class="ph">bis XX €/Std.</span></div>
+      <div class="fact"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Region Stuttgart</div>
+      <div class="fact"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Vollzeit, flexible Schichten</div>
+    </div>
+    <button class="btn" data-open-funnel><span class="t">Passt 1:1-Pflege zu mir?<small>2 Minuten · Streng vertraulich</small></span> →</button>
+    <div class="box" style="margin-top:20px">
+      <div class="box-title">Das brauchst du für diese Stelle</div>
+      <ul class="checks">
+        <li><span><b>Examen</b> als Pflegefachfrau/-mann, Gesundheits- und Krankenpfleger:in oder Altenpfleger:in</span></li>
+        <li><span><b>Empathie, Zuverlässigkeit</b> und Teamgeist</span></li>
+        <li><span><b>Lust zu lernen.</b> Beatmung bringen wir dir bei.</span></li>
+        <li><span><b>Wohnort</b> in oder um Stuttgart</span></li>
       </ul>
     </div>
+    <div class="box">
+      <a class="rating" href="https://www.google.com/maps/place/Almina+Pflege+GmbH/@48.7194066,9.09655,17z/data=!4m8!3m7!1s0x4799db3e6cbd9607:0xf58bcd94605c1bbd!8m2!3d48.7194066!4d9.09655!9m1!1b1!16s%2Fg%2F11b6d7s1z0" target="_blank" rel="noopener">
+        <span class="g">G</span>
+        <div><span class="stars">★★★★★</span><strong>4,8 von 5</strong><span>12 Bewertungen auf Google</span></div>
+      </a>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ================= TRUST ================= -->
-<div class="trust">
-  <div class="wrap">
-    <span>24/7 außerklinische Intensivpflege</span>
-    <span>Pflege nach Leitlinien der DGP</span>
-    <span>Expertenstandards des DNQP</span>
-    <span>Hospitation vorab möglich</span>
-  </div>
-  <div class="wrap" style="margin-top:14px;justify-content:center"><img src="https://almina-pflege.de/resources/logos-verband-almina.png" alt="Almina Pflege ist Mitglied in Fachverbänden" style="height:56px;width:auto" loading="lazy"></div>
-</div>
-
-<!-- ================= REQUIREMENTS ================= -->
-<section class="req">
-  <div class="wrap">
-    <span class="eyebrow">Das bringst du mit</span>
-    <div class="section-line"></div>
-    <h2 class="reveal">Mehr braucht es nicht.</h2>
-    <p class="lead">Du musst kein Beatmungs-Profi sein. Was zählt, ist deine Ausbildung – und dass du Lust hast, Neues zu lernen.</p>
-    <ul class="req-list stagger">
-      <li><span class="chk">✓</span><div><b>Examinierte Pflegefachkraft</b><br><span style="color:var(--muted)">Pflegefachfrau/-mann, Gesundheits- und Krankenpfleger:in oder Altenpfleger:in</span></div></li>
-      <li><span class="chk">✓</span><div><b>Empathie, Zuverlässigkeit &amp; Teamgeist</b><br><span style="color:var(--muted)">Du arbeitest gern eng mit Patient:innen und Angehörigen zusammen.</span></div></li>
-      <li><span class="chk">✓</span><div><b>Bereitschaft zur Fortbildung</b><br><span style="color:var(--muted)">In spezielle Krankheitsbilder und Beatmung arbeiten wir dich gründlich ein.</span></div></li>
-      <li><span class="chk">✓</span><div><b>Wohnort in Stuttgart oder Umgebung</b><br><span style="color:var(--muted)">Oder an einem unserer weiteren Einsatzorte in Baden-Württemberg und Bayern.</span></div></li>
-    </ul>
-    <div class="req-note reveal">💡 <b>Noch nie beatmet?</b> Kein Problem. Mit ausführlicher Einarbeitung und bezahlter Fortbildung wirst du bei uns sicher in der Intensivpflege.</div>
-  </div>
-</section>
-
-<!-- ================= BENEFITS ================= -->
-<section id="vorteile">
-  <div class="wrap">
-    <div class="center">
-      <span class="eyebrow">Das bekommst du</span>
-      <div class="section-line"></div>
-      <h2 class="reveal">Pflege, wie sie sein sollte.</h2>
-      <p class="lead">Kein Zeitdruck, kein Patienten-Karussell – dafür Sicherheit und ein Team, das hinter dir steht.</p>
+  <!-- ===== VORTEILE ===== -->
+  <section class="sec" id="vorteile">
+    <span class="kicker reveal">Deine Vorteile</span>
+    <h2 class="reveal">Mehr Zeit für echte Pflege.</h2>
+    <div class="stats">
+      <div class="stat reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg></div><b><span id="countOne">1</span> Patient</b><span>statt Station</span></div>
+      <div class="stat reveal"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><b>Unbefristet</b><span>patientenunabhängig</span></div>
+      <div class="stat reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div><b>Fortbildung</b><span>vom Arbeitgeber bezahlt</span></div>
     </div>
-    <div class="grid g4" style="margin-top:36px">
-      <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg></div><h3>Zeit für 1:1-Pflege</h3><p>Ein Patient, volle Aufmerksamkeit. Pflege mit Ruhe statt im Minutentakt.</p></div>
-      <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h3>Sicherer Vertrag</h3><p>Unbefristete Festanstellung – unabhängig von einem einzelnen Patienten.</p></div>
-      <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div><h3>Flexible Schichten</h3><p>Flexibles Schichtmodell mit freien Tagen bei Vollzeit.</p></div>
-      <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h3>Faire Vergütung</h3><p>Attraktives Gehalt plus steuerfreie Zuschläge und Fahrtkostenerstattung.</p></div>
-      <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6"/></svg></div><h3>Betriebliche Altersvorsorge</h3><p>Wir unterstützen dich beim Aufbau deiner Rente.</p></div>
-      <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div><h3>Bezahlte Fortbildung</h3><p>Weiterbildungen in Beatmung &amp; Intensivpflege – vom Arbeitgeber finanziert.</p></div>
-      <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3>Ausführliche Einarbeitung</h3><p>Du startest nicht allein – wir begleiten dich, bis du dich sicher fühlst.</p></div>
-      <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M17 11a3 3 0 1 0 0-6M1 21v-2a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v2M23 21v-2a4 4 0 0 0-3-3.9"/></svg></div><h3>Erfahrenes Team</h3><p>Kolleg:innen und Pflegedienstleitung, die du jederzeit erreichst.</p></div>
-    </div>
-  </div>
-</section>
+    <div class="divider"></div>
+    <div class="feat reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><div><h3>Steuerfreie Zuschläge &amp; Fahrtkosten.</h3><p>Attraktive Vergütung plus steuerfreie Zuschläge und Fahrtkostenerstattung.</p></div></div>
+    <div class="feat reveal"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div><div><h3>Flexibles Schichtmodell.</h3><p>Bei Vollzeit mit festen freien Tagen. Kein ständiges Einspringen.</p></div></div>
+    <div class="feat reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><div><h3>Du startest nicht allein.</h3><p>Ausführliche Einarbeitung, erfahrenes Team und vorab eine Hospitation.</p></div></div>
+    <div class="feat reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6"/></svg></div><div><h3>Betriebliche Altersvorsorge.</h3><p>Wir unterstützen dich beim Aufbau deiner Rente.</p></div></div>
+  </section>
 
-<!-- ================= COMPARISON ================= -->
-<section style="background:var(--sand)">
-  <div class="wrap">
-    <div class="center">
-      <span class="eyebrow">Der Unterschied</span>
-      <div class="section-line"></div>
-      <h2 class="reveal">Station vs. 1:1 bei Almina</h2>
-    </div>
-    <table class="cmp reveal">
-      <thead><tr><th></th><th>Stationsalltag</th><th>1:1 bei Almina</th></tr></thead>
-      <tbody>
-        <tr><td>Patienten</td><td>Viele gleichzeitig</td><td>Ein Patient – volle Aufmerksamkeit</td></tr>
-        <tr><td>Zeit</td><td>Dauerhetze, Minutenpflege</td><td>Zeit für individuelle Pflege</td></tr>
-        <tr><td>Dienstplan</td><td>Ständiges Einspringen</td><td>Flexibles Schichtmodell mit freien Tagen</td></tr>
-        <tr><td>Vertrag</td><td>–</td><td>Unbefristet &amp; patientenunabhängig</td></tr>
-        <tr><td>Extras</td><td>Selten</td><td>Steuerfreie Zuschläge, Fahrtkosten, Altersvorsorge</td></tr>
-        <tr><td>Start</td><td>„Learning by doing“</td><td>Ausführliche Einarbeitung &amp; Hospitation</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<!-- ================= CONDITIONS ================= -->
-<section id="konditionen">
-  <div class="wrap">
-    <span class="eyebrow">Die Konditionen</span>
-    <div class="section-line"></div>
-    <h2 class="reveal">Schwarz auf weiß.</h2>
-    <ol class="cond stagger">
-      <li><div><h3>Gehalt</h3><p><span class="ph">[Stundenlohn / Monatsgehalt einfügen, z. B. „bis XX €/Std.“]</span> – plus steuerfreie Zuschläge für Nacht-, Wochenend- und Feiertagsdienste.</p></div></li>
-      <li><div><h3>Arbeitszeit</h3><p>Vollzeit mit flexiblem Schichtmodell und festen freien Tagen. <span class="ph">[Schichtlänge, z. B. 8h/12h, und Teilzeit-Option bestätigen]</span></p></div></li>
-      <li><div><h3>Vertrag</h3><p>Unbefristete Festanstellung bei der Almina Pflege GmbH – unabhängig davon, ob ein Einsatz endet.</p></div></li>
-      <li><div><h3>Urlaub</h3><p><span class="ph">[Anzahl Urlaubstage einfügen]</span> Urlaubstage im Jahr.</p></div></li>
+  <!-- ===== KONDITIONEN ===== -->
+  <section class="sec dark" id="konditionen">
+    <span class="kicker reveal">Deine Konditionen</span>
+    <h2 class="reveal">Damit du planen kannst.</h2>
+    <ol class="cond">
+      <li class="reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><div><span class="n">01</span><h3><span class="ph">[Gehalt einfügen, z. B. „bis XX € brutto/Std.“]</span></h3><p>Plus steuerfreie Zuschläge für Nacht, Wochenende und Feiertage.</p></div></li>
+      <li class="reveal"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><div><span class="n">02</span><h3>Dein Vertrag hängt nicht am Patienten</h3><p>Unbefristet und patientenunabhängig. Endet eine Versorgung, planen wir die nächste.</p></div></li>
+      <li class="reveal"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><div><span class="n">03</span><h3>Vollzeit mit flexiblem Schichtmodell</h3><p>Feste freie Tage. <span class="ph">[Schichtlänge &amp; Teilzeit bestätigen]</span></p></div></li>
+      <li class="reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-6 7 6v11"/></svg></span><div><span class="n">04</span><h3><span class="ph">[XX]</span> Urlaubstage &amp; Altersvorsorge</h3><p>Betriebliche Altersvorsorge und bezahlte Fortbildungen inklusive.</p></div></li>
     </ol>
-  </div>
-</section>
+  </section>
 
-<!-- ================= TESTIMONIALS (echte Google-Bewertungen) ================= -->
-<section style="background:var(--sand)">
-  <div class="wrap">
-    <div class="center">
-      <span class="eyebrow">Bewertungen</span>
-      <div class="section-line"></div>
-      <h2 class="reveal">Was andere über Almina sagen</h2>
-      <a class="g-rating" href="https://www.google.com/maps/place/Almina+Pflege+GmbH/@48.7194066,9.09655,17z/data=!4m8!3m7!1s0x4799db3e6cbd9607:0xf58bcd94605c1bbd!8m2!3d48.7194066!4d9.09655!9m1!1b1!16s%2Fg%2F11b6d7s1z0" target="_blank" rel="noopener"><b>4,8</b> <span class="stars">★★★★★</span> <span>12 Bewertungen auf Google</span></a>
+  <!-- ===== VERGLEICH ===== -->
+  <section class="sec">
+    <h2 class="reveal">Was sich im Alltag verändert.</h2>
+    <div class="cmp reveal">
+      <div class="l h">Stationsalltag</div><div class="r h">1:1 bei Almina</div>
+      <div class="l">Viele Patienten gleichzeitig</div><div class="r">Ein Patient, deine ganze Aufmerksamkeit</div>
+      <div class="l">Pflege im Minutentakt</div><div class="r">Zeit für individuelle Pflege</div>
+      <div class="l">Einspringen, wenn jemand fehlt</div><div class="r">Flexibles Schichtmodell mit freien Tagen</div>
+      <div class="l">„Learning by doing“</div><div class="r">Ausführliche Einarbeitung &amp; Hospitation</div>
+      <div class="l last">Extras? Selten.</div><div class="r last">Zuschläge, Fahrtkosten, Altersvorsorge</div>
     </div>
-    <div class="grid g3" style="margin-top:32px">
-      <div class="quote reveal"><div class="stars">★★★★★</div><p>Nette und professionelle Krankenpfleger und Krankenschwestern. Wir fühlen uns geborgen. Alle haben immer ein offenes Ohr, von der Pflege zur Verwaltung und Geschäftsführung.</p><div class="who"><span class="avatar">K</span><div><b>Karin B.</b><br><span style="color:var(--muted)">Google-Bewertung</span></div></div></div>
-      <div class="quote reveal"><div class="stars">★★★★★</div><p>Sehr gute Erfahrungen gemacht! Überaus nette und kompetente Cheffinnen!</p><div class="who"><span class="avatar">J</span><div><b>Jakob L.</b><br><span style="color:var(--muted)">Google-Bewertung</span></div></div></div>
-      <div class="quote reveal"><div class="stars">★★★★★</div><p>TOP – Pflege vom feinsten. Nur empfehlenswert!</p><div class="who"><span class="avatar">J</span><div><b>Jürgen U.</b><br><span style="color:var(--muted)">Google-Bewertung</span></div></div></div>
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- ================= LOCATIONS / COMPANY ================= -->
-<section class="loc" id="ueber-uns">
-  <div class="wrap loc-grid">
-    <img class="reveal-l" src="https://almina-pflege.de/media/3zu1/team.jpg" alt="Das Team von Almina Pflege" loading="lazy">
-    <div>
-    <span class="eyebrow" style="color:#fff;opacity:.85">Über Almina Pflege</span>
-    <div class="section-line"></div>
-    <h2 class="reveal">Almina – „die Seele“ und „die Beschützerin“.</h2>
-    <p class="lead">Unser Name verbindet „Alma“ (Seele) und „Wilhelmina“ (Beschützerin). Genau so pflegen wir: beatmete und intensivpflichtige Menschen, 24 Stunden in ihrem Zuhause – mit Menschlichkeit, Empathie und Achtung der Würde. Einsätze nach Möglichkeit nah an deinem Wohnort:</p>
-    <div class="chips">
-      <span class="chip">Stuttgart</span><span class="chip">Fellbach</span><span class="chip">Esslingen / Altbach</span><span class="chip">Ludwigsburg</span><span class="chip">Neuhausen</span><span class="chip">Filderstadt</span><span class="chip">Kirchheim unter Teck</span><span class="chip">Kernen im Remstal</span><span class="chip">Aichelberg</span><span class="chip">Nagold</span><span class="chip">Sulz am Neckar</span><span class="chip">Zusmarshausen</span><span class="chip">Burgberg im Allgäu</span>
-    </div>
-    </div>
-  </div>
-</section>
+  <!-- ===== BEWERTUNGEN (echt, Google) ===== -->
+  <section class="sec tint">
+    <span class="kicker reveal">Bewertungen auf Google</span>
+    <h2 class="reveal">Was andere über Almina sagen.</h2>
+    <div class="quote reveal"><span class="stars">★★★★★</span><p>Nette und professionelle Krankenpfleger und Krankenschwestern. Wir fühlen uns geborgen. Alle haben immer ein offenes Ohr, von der Pflege zur Verwaltung und Geschäftsführung.</p><div class="who"><span class="avatar">K</span><div><b>Karin B.</b><br><span>Google-Bewertung</span></div></div></div>
+    <div class="quote reveal"><span class="stars">★★★★★</span><p>Sehr gute Erfahrungen gemacht! Überaus nette und kompetente Cheffinnen!</p><div class="who"><span class="avatar">J</span><div><b>Jakob L.</b><br><span>Google-Bewertung</span></div></div></div>
+    <div class="quote reveal"><span class="stars">★★★★★</span><p>TOP – Pflege vom feinsten. Nur empfehlenswert!</p><div class="who"><span class="avatar">J</span><div><b>Jürgen U.</b><br><span>Google-Bewertung</span></div></div></div>
+    <a class="g-link" href="https://www.google.com/maps/place/Almina+Pflege+GmbH/@48.7194066,9.09655,17z/data=!4m8!3m7!1s0x4799db3e6cbd9607:0xf58bcd94605c1bbd!8m2!3d48.7194066!4d9.09655!9m1!1b1!16s%2Fg%2F11b6d7s1z0" target="_blank" rel="noopener">Alle 12 Bewertungen ansehen →</a>
+  </section>
 
-<!-- ================= FAQ ================= -->
-<section id="faq">
-  <div class="wrap" style="max-width:820px">
-    <div class="center">
-      <span class="eyebrow">Häufige Fragen</span>
-      <div class="section-line"></div>
-      <h2 class="reveal">Du fragst, wir antworten.</h2>
+  <!-- ===== ÜBER UNS ===== -->
+  <section class="sec" id="ueber-uns">
+    <span class="kicker reveal">Über Almina Pflege</span>
+    <h2 class="reveal">„Die Seele“ und „die Beschützerin“.</h2>
+    <div class="team reveal"><img src="https://almina-pflege.de/media/3zu1/team.jpg" alt="Das Team von Almina Pflege" loading="lazy"></div>
+    <p class="lead reveal">Unser Name verbindet „Alma“ (Seele) und „Wilhelmina“ (Beschützerin). So pflegen wir beatmete und intensivpflichtige Menschen: 24 Stunden in ihrem Zuhause, mit Menschlichkeit, Empathie und Achtung der Würde.</p>
+    <div class="box-title reveal" style="margin-top:6px">Einsätze nah an deinem Wohnort</div>
+    <div class="chips reveal">
+      <span class="chip">Stuttgart</span><span class="chip">Fellbach</span><span class="chip">Esslingen / Altbach</span><span class="chip">Ludwigsburg</span><span class="chip">Neuhausen</span><span class="chip">Filderstadt</span><span class="chip">Kirchheim u. T.</span><span class="chip">Kernen i. R.</span><span class="chip">Aichelberg</span><span class="chip">Nagold</span><span class="chip">Sulz a. N.</span><span class="chip">Zusmarshausen</span><span class="chip">Burgberg i. A.</span>
     </div>
-    <div class="faq-group reveal">
-      <h3>Geld &amp; Sicherheit</h3>
-      <details><summary>Was verdiene ich wirklich?</summary><p><span class="ph">[Gehaltsspanne einfügen]</span> Dazu kommen steuerfreie Zuschläge für Nacht-, Wochenend- und Feiertagsdienste sowie Fahrtkostenerstattung. Die genaue Höhe besprechen wir offen im ersten Telefonat.</p></details>
-      <details><summary>Was passiert, wenn mein Patient wegfällt?</summary><p>Nichts Schlimmes für dich: Du bist unbefristet und patientenunabhängig bei uns angestellt. Endet eine Versorgung, planen wir dich in einer anderen Versorgung ein – du bleibst fest angestellt.</p></details>
-      <details><summary>Ist meine Bewerbung vertraulich?</summary><p>Ja. Deine Daten gehen nur an unser Recruiting-Team und werden niemals an deinen aktuellen Arbeitgeber weitergegeben.</p></details>
-    </div>
-    <div class="faq-group reveal">
-      <h3>Dein Arbeitsalltag</h3>
-      <details><summary>Ich habe keine Erfahrung mit Beatmung. Geht das trotzdem?</summary><p>Ja! Wichtig ist deine Bereitschaft, Neues zu lernen. Du bekommst eine ausführliche Einarbeitung und bezahlte Fortbildungen in Beatmung und speziellen Krankheitsbildern.</p></details>
+    <div class="badges reveal"><img src="https://almina-pflege.de/resources/logos-verband-almina.png" alt="Almina Pflege ist Mitglied in Fachverbänden" loading="lazy"></div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="sec grey" id="faq">
+    <span class="kicker reveal">Häufige Fragen</span>
+    <h2 class="reveal">Du fragst, wir antworten.</h2>
+    <div class="reveal">
+      <div class="faq-h">Geld &amp; Sicherheit</div>
+      <details><summary>Was verdiene ich wirklich?</summary><p><span class="ph">[Gehaltsspanne einfügen]</span> Dazu kommen steuerfreie Zuschläge und Fahrtkostenerstattung. Die genaue Höhe besprechen wir offen im ersten Telefonat.</p></details>
+      <details><summary>Was passiert, wenn mein Patient wegfällt?</summary><p>Du bist unbefristet und patientenunabhängig angestellt. Endet eine Versorgung, planen wir dich in einer anderen ein. Du bleibst fest angestellt.</p></details>
+      <details><summary>Ist meine Bewerbung vertraulich?</summary><p>Ja. Deine Daten gehen nur an unser Recruiting-Team und niemals an deinen aktuellen Arbeitgeber.</p></details>
+      <div class="faq-h">Dein Arbeitsalltag</div>
+      <details><summary>Ich habe keine Erfahrung mit Beatmung. Geht das?</summary><p>Ja! Wichtig ist deine Bereitschaft, Neues zu lernen. Du bekommst eine ausführliche Einarbeitung und bezahlte Fortbildungen in Beatmung und speziellen Krankheitsbildern.</p></details>
       <details><summary>Welche Ausbildung brauche ich?</summary><p>Eine abgeschlossene Ausbildung als Pflegefachfrau/-mann, Gesundheits- und Krankenpfleger:in oder Altenpfleger:in.</p></details>
-      <details><summary>Wie sehen die Schichten aus?</summary><p>Wir arbeiten mit einem flexiblen Schichtmodell; bei Vollzeit hast du feste freie Tage. <span class="ph">[Schichtlängen ergänzen]</span></p></details>
+      <details><summary>Wie sehen die Schichten aus?</summary><p>Flexibles Schichtmodell, bei Vollzeit mit festen freien Tagen. <span class="ph">[Schichtlängen ergänzen]</span></p></details>
       <details><summary>Kann ich vorher reinschnuppern?</summary><p>Sehr gern. Wir bieten dir eine Hospitation an, damit du die 1:1-Pflege und dein Team vorab kennenlernst.</p></details>
-      <details><summary>Geht das auch in Teilzeit?</summary><p><span class="ph">[Mit Almina klären: Teilzeit möglich? Antwort einfügen]</span></p></details>
+      <details><summary>Geht das auch in Teilzeit?</summary><p><span class="ph">[Mit Almina klären und Antwort einfügen]</span></p></details>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ================= FINAL CTA ================= -->
-<section class="final">
-  <div class="wrap">
+  <!-- ===== ABSCHLUSS ===== -->
+  <section class="sec final">
     <h2 class="reveal">Bereit für Pflege mit Zeit?</h2>
-    <p class="lead" style="margin:0 auto 28px">Beantworte ein paar kurze Fragen – wir melden uns telefonisch bei dir. Kein Anschreiben, kein Lebenslauf nötig.</p>
-    <button class="btn btn-primary" data-open-funnel>Ja, ich bin bereit →</button>
-    <span class="btn-sub">2 Minuten · Lebenslauf optional</span>
-    <p style="margin-top:28px;color:var(--muted)">Lieber direkt sprechen? <a href="tel:+4971188784141" style="color:var(--petrol);font-weight:700">0711 88 78 41 41</a> · Mo–Fr 9–17 Uhr</p>
-  </div>
-</section>
+    <p class="lead reveal">Ein paar kurze Fragen, dann rufen wir dich an. Kein Anschreiben, kein Lebenslauf nötig.</p>
+    <button class="btn reveal" data-open-funnel><span class="t">Ja, ich bin bereit<small>2 Minuten · Lebenslauf optional</small></span> →</button>
+    <p class="contact">Lieber direkt sprechen?<br><a href="tel:+4971188784141">0711 88 78 41 41</a> · <a href="mailto:info@almina-pflege.de">info@almina-pflege.de</a><br>Mo–Fr 9–17 Uhr</p>
+  </section>
 
-<footer>
-  <div class="wrap">
-    <div><b style="color:#fff">Almina Pflege GmbH</b><br>Thingstraße 29 · 70565 Stuttgart<br>info@almina-pflege.de · 0711 88 78 41 41</div>
-    <div><a href="https://almina-pflege.de/impressum/">Impressum</a><a href="https://almina-pflege.de/datenschutz/">Datenschutz</a><a href="https://almina-pflege.de/karriere-jobs/">Alle Stellen</a></div>
-  </div>
-</footer>
+  <footer>
+    <b style="color:var(--ink)">Almina Pflege GmbH</b> · Thingstraße 29 · 70565 Stuttgart<br><br>
+    <a href="https://almina-pflege.de/impressum/">Impressum</a><a href="https://almina-pflege.de/datenschutz/">Datenschutz</a><a href="https://almina-pflege.de/karriere-jobs/">Alle Stellen</a>
+  </footer>
+</main>
 
-<div class="mobile-cta" id="mobileCta"><button class="btn btn-primary" data-open-funnel>Jetzt in 2 Min. bewerben</button></div>
+<div class="mobile-cta" id="mobileCta"><button class="btn" data-open-funnel>Passt 1:1-Pflege zu mir? →</button></div>
 
 <!-- ================= FUNNEL ================= -->
 <div class="funnel" id="funnel" role="dialog" aria-modal="true" aria-label="Bewerbung">
