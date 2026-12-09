@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pflegefachkraft Intensivpflege (m/w/d), 1:1-Pflege Stuttgart · Almina Pflege</title>
-<meta name="description" content="1:1-Intensivpflege statt Stationsstress: Werde Pflegefachkraft (m/w/d) bei Almina Pflege in Stuttgart und Umgebung. In 2 Minuten bewerben, ohne Anschreiben.">
+<title>Pflegefachkraft Intensivpflege (m/w/d) Stuttgart · Almina Pflege</title>
+<meta name="description" content="Du gibst jeden Tag alles – und keiner sieht es? Werde Pflegefachkraft (m/w/d) bei Almina Pflege in Stuttgart: unbefristet, 14,5 Dienste im Monat, familiär geführt. In 2 Minuten bewerben.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -210,6 +210,34 @@ footer a{color:var(--ink);text-decoration:none;margin:0 8px;font-weight:600}
 .done-icon{width:64px;height:64px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:1.9rem;margin-bottom:12px;animation:popIn .6s var(--ease)}
 @keyframes popIn{0%{transform:scale(0)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
 
+
+/* ===== Pains ===== */
+.pains{list-style:none;display:grid;gap:10px}
+.pains li{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:.92rem;color:var(--muted);transition:transform .4s var(--ease),border-color .3s}
+.pains li b{color:var(--ink)}
+.pains li:hover{transform:translateX(4px);border-color:#E3C9C9}
+.pains .x{flex:none;width:26px;height:26px;border-radius:50%;background:#F3F3F3;color:#9A9A9A;display:grid;place-items:center;font-size:.75rem;font-weight:800}
+.turn{margin-top:18px;background:var(--teal);color:#fff;border-radius:18px;padding:18px 18px;font-size:.95rem;line-height:1.5;position:relative}
+.turn b{display:block;font-size:1.1rem;margin-bottom:4px}
+
+/* ===== Funnel als eigene Seite ===== */
+body.funnel-open .page, body.funnel-open .mobile-cta, body.funnel-open .progress-top{display:none}
+.funnel{position:fixed;inset:0;z-index:100;background:var(--bg);display:none;overflow-y:auto;padding:0}
+.funnel.open{display:block}
+.f-box{max-width:480px;width:100%;margin:0 auto;min-height:100vh;max-height:none;overflow:visible;background:#fff;border-radius:0;box-shadow:0 0 0 1px var(--line),0 30px 80px rgba(0,0,0,.05);animation:pageIn .5s var(--ease)}
+@media(min-width:520px){.f-box{margin:24px auto;min-height:calc(100vh - 48px);border-radius:32px}}
+@keyframes pageIn{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
+.f-top{display:flex;justify-content:space-between;align-items:center;padding:22px 24px 4px}
+.f-top .logo-pill img{height:40px}
+.f-exit{background:none;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font:inherit;font-size:.78rem;font-weight:700;color:var(--ink);cursor:pointer}
+.f-exit:hover{border-color:var(--teal);color:var(--teal)}
+.f-head{padding:14px 24px 0}
+.f-close{display:none}
+.f-step.active{animation:stepIn .45s var(--ease)}
+@keyframes stepIn{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:none}}
+.f-trust{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;padding:8px 24px 26px;font-size:.75rem;color:var(--muted)}
+.f-trust span::before{content:"✓ ";color:var(--teal);font-weight:800}
+
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal{opacity:1!important;transform:none!important}}
 </style>
 </head>
@@ -230,24 +258,24 @@ footer a{color:var(--ink);text-decoration:none;margin:0 8px;font-weight:600}
   <!-- ===== HERO ===== -->
   <section class="hero">
     <p class="jobtitle">Pflegefachkraft Intensivpflege (m/w/d)</p>
-    <h1>Du liebst die Pflege. Nur nicht den <span class="u">Stationsstress</span>.</h1>
+    <h1>Du gibst jeden Tag alles. Und <span class="u">keiner sieht es</span>?</h1>
     <div class="hero-img">
       <img src="https://almina-pflege.de/media/3zu1/startseite.jpg" alt="Pflegefachkraft von Almina in der 1:1-Intensivpflege">
       <div class="float"><b>4,8</b><span class="stars">★★★★★</span> Google</div>
     </div>
-    <p class="sub">Außerklinische 1:1-Intensivpflege rund um Stuttgart: <b>1 Patient statt einer ganzen Station.</b> Endlich wieder Zeit für gute Pflege.</p>
+    <p class="sub">Dauerstress, ständiges Einspringen und Chefs, die nur Lücken im Dienstplan sehen? <b>Bei Almina Pflege zählt deine Arbeit</b>: unbefristet, planbar und mit einem Team, das hinter dir steht.</p>
     <div class="facts">
       <div class="fact"><svg viewBox="0 0 24 24"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>Attraktiv + steuerfreie Zuschläge</div>
       <div class="fact"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Region Stuttgart</div>
       <div class="fact"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>14,5 Dienste im Monat</div>
     </div>
-    <button class="btn" data-open-funnel><span class="t">Passt 1:1-Pflege zu mir?<small>2 Minuten · Streng vertraulich</small></span> →</button>
+    <button class="btn" data-open-funnel><span class="t">Passt Almina zu mir?<small>2 Minuten · Streng vertraulich</small></span> →</button>
     <div class="box" style="margin-top:20px">
       <div class="box-title">Das brauchst du für diese Stelle</div>
       <ul class="checks">
         <li><span><b>Examen</b> als Pflegefachfrau/-mann, Gesundheits- und Krankenpfleger:in oder Altenpfleger:in</span></li>
         <li><span><b>Empathie, Zuverlässigkeit</b> und Teamgeist</span></li>
-        <li><span><b>Lust zu lernen.</b> Beatmung bringen wir dir bei.</span></li>
+        <li><span><b>Lust auf Neues.</b> In Beatmung arbeiten wir dich ein.</span></li>
         <li><span><b>Wohnort</b> in oder um Stuttgart</span></li>
       </ul>
     </div>
@@ -259,12 +287,26 @@ footer a{color:var(--ink);text-decoration:none;margin:0 8px;font-weight:600}
     </div>
   </section>
 
+  <!-- ===== PAINS ===== -->
+  <section class="sec" id="kennst-du-das">
+    <span class="kicker reveal">Kommt dir das bekannt vor?</span>
+    <h2 class="reveal">Du liebst die Pflege. Aber nicht so.</h2>
+    <ul class="pains">
+      <li class="reveal"><span class="x">✕</span><div><b>Dauerstress ohne Pause.</b> Du rennst von Aufgabe zu Aufgabe und kommst trotzdem nie hinterher.</div></li>
+      <li class="reveal"><span class="x">✕</span><div><b>Dein Frei ist nie sicher.</b> Das Telefon klingelt, und schon springst du wieder ein.</div></li>
+      <li class="reveal"><span class="x">✕</span><div><b>Keine Anerkennung.</b> Du gibst alles, aber ein ehrliches „Danke“ hörst du selten.</div></li>
+      <li class="reveal"><span class="x">✕</span><div><b>Chefs, die nicht zuhören.</b> Probleme werden weggeschoben, statt gelöst.</div></li>
+      <li class="reveal"><span class="x">✕</span><div><b>Kaum Zeit für deine Patienten.</b> Dabei bist du genau dafür Pflegekraft geworden.</div></li>
+    </ul>
+    <div class="turn reveal"><b>Das muss nicht so bleiben.</b> Bei Almina Pflege arbeitest du in der außerklinischen Intensivpflege, mit Zeit für deinen Patienten, einem planbaren Dienstplan und einem Team, das dich sieht.</div>
+  </section>
+
   <!-- ===== VORTEILE ===== -->
   <section class="sec" id="vorteile">
     <span class="kicker reveal">Deine Vorteile</span>
-    <h2 class="reveal">Mehr Zeit für echte Pflege.</h2>
+    <h2 class="reveal">Endlich ein Job, der dich wertschätzt.</h2>
     <div class="stats">
-      <div class="stat reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg></div><b><span id="countOne">1</span> Patient</b><span>statt Station</span></div>
+      <div class="stat reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg></div><b><span id="countOne">14,5</span> Dienste</b><span>im Monat, Rest frei</span></div>
       <div class="stat reveal"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><b>Unbefristet</b><span>patientenunabhängig</span></div>
       <div class="stat reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div><b>Fortbildung</b><span>vom Arbeitgeber bezahlt</span></div>
     </div>
@@ -289,14 +331,16 @@ footer a{color:var(--ink);text-decoration:none;margin:0 8px;font-weight:600}
 
   <!-- ===== VERGLEICH ===== -->
   <section class="sec">
-    <h2 class="reveal">Was sich im Alltag verändert.</h2>
+    <span class="kicker reveal">Der Unterschied</span>
+    <h2 class="reveal">Was Almina anders macht.</h2>
     <div class="cmp reveal">
-      <div class="l h">Stationsalltag</div><div class="r h">1:1 bei Almina</div>
-      <div class="l">Viele Patienten gleichzeitig</div><div class="r">Ein Patient, deine ganze Aufmerksamkeit</div>
-      <div class="l">Pflege im Minutentakt</div><div class="r">Zeit für individuelle Pflege</div>
-      <div class="l">Einspringen, wenn jemand fehlt</div><div class="r">14,5 Dienste im Monat, der Rest ist frei</div>
-      <div class="l">„Learning by doing“</div><div class="r">Ausführliche Einarbeitung &amp; Hospitation</div>
-      <div class="l last">Extras? Selten.</div><div class="r last">Zuschläge, Kilometergeld, Altersvorsorge</div>
+      <div class="l h">Bei vielen Arbeitgebern</div><div class="r h">Bei Almina Pflege</div>
+      <div class="l">Ständig einspringen, das Frei wird gestrichen</div><div class="r">14,5 Dienste im Monat, der Rest ist frei. Blockarbeit möglich.</div>
+      <div class="l">Der Vertrag hängt am Einsatz</div><div class="r">Unbefristet &amp; patientenunabhängig</div>
+      <div class="l">Chefs ohne offenes Ohr</div><div class="r">Familiär geführt, Pflegedienstleitung an deiner Seite</div>
+      <div class="l">Ins kalte Wasser geworfen</div><div class="r">Sehr gute Einarbeitung &amp; Hospitation vorab</div>
+      <div class="l">Fortbildung? Zahlst du selbst.</div><div class="r">Fort- &amp; Weiterbildungen vom Arbeitgeber bezahlt</div>
+      <div class="l last">Zuschläge? Kaum der Rede wert.</div><div class="r last">Steuerfreie Zuschläge, Kilometergeld, Altersvorsorge</div>
     </div>
   </section>
 
@@ -343,8 +387,8 @@ footer a{color:var(--ink);text-decoration:none;margin:0 8px;font-weight:600}
 
   <!-- ===== ABSCHLUSS ===== -->
   <section class="sec final">
-    <h2 class="reveal">Bereit für Pflege mit Zeit?</h2>
-    <p class="lead reveal">Ein paar kurze Fragen, dann rufen wir dich an. Kein Anschreiben, kein Lebenslauf nötig.</p>
+    <h2 class="reveal">Du hast Besseres verdient.</h2>
+    <p class="lead reveal">Ein paar kurze Fragen, dann rufen wir dich an. Kein Anschreiben, kein Lebenslauf nötig. Dein aktueller Arbeitgeber erfährt nichts.</p>
     <button class="btn reveal" data-open-funnel><span class="t">Ja, ich bin bereit<small>2 Minuten · Lebenslauf optional</small></span> →</button>
     <p class="contact">Lieber direkt sprechen?<br><a href="tel:+4971188784141">0711 88 78 41 41</a> · <a href="mailto:info@almina-pflege.de">info@almina-pflege.de</a><br>Mo–Fr 9–17 Uhr</p>
   </section>
@@ -355,11 +399,15 @@ footer a{color:var(--ink);text-decoration:none;margin:0 8px;font-weight:600}
   </footer>
 </main>
 
-<div class="mobile-cta" id="mobileCta"><button class="btn" data-open-funnel>Passt 1:1-Pflege zu mir? →</button></div>
+<div class="mobile-cta" id="mobileCta"><button class="btn" data-open-funnel>Passt Almina zu mir? →</button></div>
 
 <!-- ================= FUNNEL ================= -->
 <div class="funnel" id="funnel" role="dialog" aria-modal="true" aria-label="Bewerbung">
   <div class="f-box">
+    <div class="f-top">
+      <span class="logo-pill"><img src="https://almina-pflege.de/resources/almina-pflege-alminista.svg" alt="Almina Pflege GmbH"></span>
+      <button class="f-exit" id="fExit">← Zurück zur Seite</button>
+    </div>
     <div class="f-head">
       <div class="f-progress"><i id="fBar"></i></div>
       <button class="f-close" id="fClose" aria-label="Schließen">×</button>
@@ -489,6 +537,7 @@ footer a{color:var(--ink);text-decoration:none;margin:0 8px;font-weight:600}
       </div>
 
     </div>
+    <div class="f-trust"><span>Streng vertraulich</span><span>Ohne Anschreiben</span><span>Rückruf in der Regel am nächsten Werktag</span></div>
   </div>
 </div>
 
@@ -516,18 +565,23 @@ const FORM_ENDPOINT = "";
     current = id;
     steps.forEach(s => s.classList.toggle('active', s.dataset.step === id));
     const idx = order.indexOf(id);
-    bar.style.width = (id === 'done' ? 100 : id === 'ko' ? 100 : ((idx) / order.length) * 100) + '%';
-    funnel.querySelector('.f-box').scrollTop = 0;
+    bar.style.width = (id === 'done' ? 100 : id === 'ko' ? 100 : ((idx + 1) / (order.length + 1)) * 100) + '%';
+    funnel.scrollTop = 0;
   }
-  function open(){ funnel.classList.add('open'); document.body.style.overflow='hidden'; if(!current) show('1',false); else show(current,false); }
-  function close(){ funnel.classList.remove('open'); document.body.style.overflow=''; }
+  let savedY = 0;
+  function open(){ savedY = scrollY; funnel.classList.add('open'); document.body.classList.add('funnel-open');
+    if(location.hash !== '#bewerbung') window.history.pushState({funnel:1}, '', '#bewerbung');
+    funnel.scrollTop = 0; scrollTo(0,0); show(current || '1', false); }
+  function closeUI(){ funnel.classList.remove('open'); document.body.classList.remove('funnel-open'); scrollTo(0, savedY); }
+  function close(){ if(location.hash === '#bewerbung') window.history.back(); else closeUI(); }
+  addEventListener('popstate', () => { if(location.hash !== '#bewerbung' && funnel.classList.contains('open')) closeUI(); });
+  document.getElementById('fExit').addEventListener('click', close);
   function restart(){ Object.keys(data).forEach(k=>delete data[k]); history=[]; cvFile=null;
     funnel.querySelectorAll('.opt.sel').forEach(o=>o.classList.remove('sel'));
     document.getElementById('cvName').textContent=''; document.getElementById('contactForm').reset(); show('1',false); }
 
   document.querySelectorAll('[data-open-funnel]').forEach(b => b.addEventListener('click', open));
   document.getElementById('fClose').addEventListener('click', close);
-  funnel.addEventListener('click', e => { if(e.target === funnel) close(); });
   document.addEventListener('keydown', e => { if(e.key === 'Escape') close(); });
   funnel.querySelectorAll('[data-restart]').forEach(b => b.addEventListener('click', restart));
   funnel.querySelectorAll('.f-back').forEach(b => b.addEventListener('click', () => { if(history.length) show(history.pop(), false); }));
@@ -607,10 +661,11 @@ const FORM_ENDPOINT = "";
   const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target);}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
   document.querySelectorAll('.reveal, .reveal-l').forEach(el=>rv.observe(el));
 
-  // Zähler im Hero: 10 → 1
+  // Zähler: 0 → 14,5 Dienste
   const c1=document.getElementById('countOne');
-  if(c1 && !matchMedia('(prefers-reduced-motion: reduce)').matches){let n=10;c1.textContent=n;
-    setTimeout(()=>{const t=setInterval(()=>{n--;c1.textContent=n;if(n<=1)clearInterval(t);},90);},1300);}
+  if(c1 && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    const run=()=>{let n=0;const t=setInterval(()=>{n+=0.5;c1.textContent=String(n).replace('.',',');if(n>=14.5){c1.textContent='14,5';clearInterval(t);}},45);};
+    const co=new IntersectionObserver(es=>{if(es[0].isIntersecting){run();co.disconnect();}},{threshold:.6});co.observe(c1);}
 
   show('1', false);
 })();
